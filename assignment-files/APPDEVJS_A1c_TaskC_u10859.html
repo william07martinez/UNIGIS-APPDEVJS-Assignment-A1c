@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task C - Car Object</title>
+    <script>
+        // Create a car object with properties and methods
+        let car = {
+            //properties
+            colour: 'red',
+            isMoving: false, //car is not moving
+
+            //methods
+            drive: function(){
+                this.isMoving = true;
+                console.log('drive');
+            },
+
+            stop: function(){
+                this.isMoving = false;
+                console.log('stop');
+            }
+        };
+
+        //Emulate the car by calling methods and printing property values
+        console.log(' ****** CAR SIMULATION *****');
+
+        // Initial state
+        console.log( `Car colour: ${car.colour}`);
+        console.log(`Is car moving? ${car.isMoving}`);
+
+        console.log('\n --- Starting the car ---');
+        car.drive(); //This will print "drive" and set isMoving to true
+        console.log(`Is car moving? ${car.isMoving}`);
+
+        console.log('\n--- Stopping the car ---');
+        car.stop(); // This will print "stop" and set isMoving to false
+        console.log(`Is car moving? ${car.isMoving}`);
+        
+        console.log('\n--- Starting again ---');
+        car.drive(); // Drive again
+        console.log(`Is car moving? ${car.isMoving}`);
+        
+        console.log('\n--- Final state ---');
+        console.log(`Car colour: ${car.colour}`);
+        console.log(`Is car moving? ${car.isMoving}`);
+    </script>
+</head>
+<body>
+    <h1>
+        Task C: Car Object
+    </h1>
+    <p>
+        Open the browser's Developer Tools (F12) and check the Console tab to see the car simulation
+    </p>
+    <p>
+        This program creates a car object with properties (colour, isMoving) and methods (drive, stop)
+    </p>
+    <footer>
+        William Alexander Martinez Gonzalez - Bogotá (Colombia)
+    </footer>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task A - Cilynder Volume Calculator</title>
+    <script>
+        // I parameterize the constant pi with five decimal places
+        const PI = 3.14159;
+        // Now, to calculate the volume, we need the variables radius, 
+        // height, and the resulting volume. A function is created that 
+        // receives the radius and height as parameters, and returns the 
+        // volume as a result.
+        function calculateCylinderVolume(radius, height){
+            // V= pi * r2 *h
+            let volume = PI * radius * radius * height;
+            // round to three decimal places.
+            return parseFloat(volume.toFixed(3));
+        }
+
+        // Ask user for radius
+        let radiusInput = prompt('Enter the radius of the cylinder in meters: ');
+        let radius = parseFloat(radiusInput);
+
+        // Ask user for height
+        let heightInput = prompt('Enter the height of the cylinder in meters: ');
+        let height = parseFloat(heightInput);
+
+        // Using the function we created:
+        let volume =  calculateCylinderVolume(radius, height);
+
+        // Output result to console 
+        console.log(`The volume of the cylinder is: ${volume} cubic meters`);
+    </script>
+</head>
+<body>
+    <h1>
+        Task A: cylinder Volume Calculator
+    </h1>
+    <p>
+        Open the browser's Developer Tools (F12) and check the Console tab to see the result.
+    </p>
+    <p>
+        The program will ask you for the radius and height of a cylinder, then calculate its volume
+    </p>
+    <footer>
+        William Alexander Martinez Gonzalez - Bogotá (Colombia)
+    </footer>
+</body>
+</html>

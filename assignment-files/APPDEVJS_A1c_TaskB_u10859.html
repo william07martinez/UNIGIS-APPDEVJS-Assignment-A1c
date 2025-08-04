@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task B - Sum of Odd Numbers</title>
+    <script>
+        //To determine if a number is odd, a function is established that 
+        // receives a number to verify and returns a boolean with true or false
+        function isNumberOdd(number){
+            return number % 2 !== 0;
+        }
+
+        //Now, a function sums up all odd numbers in an array
+        // receives an array and return the sum
+        function sumOddNumbers(numberList){
+            let sum = 0;
+
+            //use for-of loop as required
+            for (let number of numberList){
+                if (isNumberOdd(number)){
+                    sum += number;
+                    console.log(`The number ${number} is odd`)
+                } else {
+                    console.log(`The number ${number} is not odd`)
+                }
+            }
+
+            return sum;
+        }
+
+        // Test data provided in the assignment
+        let testNumbers = [1, 5, 8, 58, 85, 805, 510, 24, 4, 16]
+
+        // Calculate sum of odd numbers
+        let result = sumOddNumbers(testNumbers);
+
+        // Output result to console
+        console.log(`The sum of odd numbers in the array [${testNumbers.join(', ')}] is: ${result}`)
+
+
+    </script>
+</head>
+<body>
+    <h1>
+        Task B: Sum of Odd Numbers
+    </h1>
+    <p>
+        Open the browser's Developer Tools (F12) and check the Console tab to see the result
+    </p>
+    <p>
+        This program sums up all odd numbers from the array: [1, 5, 8, 58, 85, 805, 510, 24, 4, 16]
+    </p>
+    <footer>
+        William Alexander Martinez Gonzalez - Bogotá (Colombia)
+    </footer>
+</body>
+</html>
