@@ -5,18 +5,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Task B - Sum of Odd Numbers</title>
     <script>
-        //To determine if a number is odd, a function is established that 
-        // receives a number to verify and returns a boolean with true or false
+        //creación de función para verificar si un número es par, el resultado es un booleano
         function isNumberOdd(number){
             return number % 2 !== 0;
         }
 
-        //Now, a function sums up all odd numbers in an array
-        // receives an array and return the sum
+        //Función que suma los números impares
         function sumOddNumbers(numberList){
             let sum = 0;
 
-            //use for-of loop as required
+            //Uso de ciclo for para recorrer la lista y determinar si es impar para sumar
             for (let number of numberList){
                 if (isNumberOdd(number)){
                     sum += number;
@@ -29,13 +27,13 @@
             return sum;
         }
 
-        // Test data provided in the assignment
+        // Lista para prueba, pero debe funcionar con cualquier lista
         let testNumbers = [1, 5, 8, 58, 85, 805, 510, 24, 4, 16]
 
-        // Calculate sum of odd numbers
+        // Calculo de la suma
         let result = sumOddNumbers(testNumbers);
 
-        // Output result to console
+        // Impresión de resultado en la consola
         console.log(`The sum of odd numbers in the array [${testNumbers.join(', ')}] is: ${result}`)
 
 

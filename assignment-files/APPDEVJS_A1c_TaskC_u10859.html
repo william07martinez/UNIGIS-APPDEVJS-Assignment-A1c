@@ -5,13 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Task C - Car Object</title>
     <script>
-        // Create a car object with properties and methods
+        // Creación del objeto carro con propiedades y métodos.
         let car = {
-            //properties
+            //Propiedades
             colour: 'red',
-            isMoving: false, //car is not moving
+            isMoving: false, //El carro no está en movimiento
 
-            //methods
+            //Métodos
             drive: function(){
                 this.isMoving = true;
                 console.log('drive');
@@ -23,23 +23,23 @@
             }
         };
 
-        //Emulate the car by calling methods and printing property values
+        //Emulación del carro llamando sus propiedades y métodos.
         console.log(' ****** CAR SIMULATION *****');
 
-        // Initial state
+        // Estado inicial
         console.log( `Car colour: ${car.colour}`);
         console.log(`Is car moving? ${car.isMoving}`);
 
         console.log('\n --- Starting the car ---');
-        car.drive(); //This will print "drive" and set isMoving to true
+        car.drive(); //Aquí deberá imprimir en movimiento cuando se pregunte si está en movimiento
         console.log(`Is car moving? ${car.isMoving}`);
 
         console.log('\n--- Stopping the car ---');
-        car.stop(); // This will print "stop" and set isMoving to false
+        car.stop(); // imprimirá que está detenido
         console.log(`Is car moving? ${car.isMoving}`);
         
         console.log('\n--- Starting again ---');
-        car.drive(); // Drive again
+        car.drive(); // Vuelve a estar en movimiento
         console.log(`Is car moving? ${car.isMoving}`);
         
         console.log('\n--- Final state ---');
